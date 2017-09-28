@@ -1,4 +1,6 @@
 
+We don't currently have a production database, but if you want to test out a new feature, try it out on a new firebase project first.
+
 ## Install firebase-tools
 ```
 $ firebase --version
