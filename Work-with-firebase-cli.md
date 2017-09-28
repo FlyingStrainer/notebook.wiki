@@ -12,7 +12,7 @@ $ firebase login --no-localhost
 You will then be prompted to login from another browser and provide an authentication code. Do so
 
 ## Check for VENote
-Navigate to ./notebook/app
+Navigate to ./notebook/app and 
 Check if VENote is already the default project
 ```
 $ firebase use
