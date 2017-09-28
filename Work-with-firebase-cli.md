@@ -1,5 +1,5 @@
 
-##Install firebase-tools
+## Install firebase-tools
 ```
 $ firebase --version
 3.12.0
@@ -7,7 +7,7 @@ $ npm install -g firebase-tools
 ...
 ```
 
-##Check for VENote
+## Check for VENote
 
 Check if VENote is already the default project
 ```
