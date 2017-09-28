@@ -64,3 +64,4 @@ $ firebase use --add
     var fire = firebase.initializeApp(config);
     export default fire;
     ```
+    Make sure that it doesn't show in `git status` so that you don't expose your apiKey to the public.
