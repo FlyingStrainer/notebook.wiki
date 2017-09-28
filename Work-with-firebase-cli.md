@@ -3,11 +3,13 @@ We don't currently have a production database, but if you want to test out a new
 
 ## Install firebase-tools and login
 ```
+$ npm install -g firebase-tools
 $ firebase --version
 3.12.0
-$ npm install -g firebase-tools
+$ firebase login --no-localhost
 ...
 ```
+You will then be prompted to login from another browser and provide an authentication code. Do so
 
 ## Check for VENote
 
