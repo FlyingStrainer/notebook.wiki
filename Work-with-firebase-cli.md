@@ -44,11 +44,11 @@ $ firebase use --add
 1. Click "Add Firebase to your web app"
 1. Copy the text between the <script> tags
   ```javascript
-// Initialize Firebase
-var config = {
-...
-};
-firebase.initializeApp(config);
+  // Initialize Firebase
+  var config = {
+    ...
+  };
+  firebase.initializeApp(config);
   ```
 1. Create file src/fire.js
   ```javascript
