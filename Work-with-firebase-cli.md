@@ -30,10 +30,10 @@ $ firebase use --add
 ```
 
 Add VENote to the project
-Go to https://console.firebase.google.com/
-Click "VENote"
-Click "Add Firebase to your web app"
-Copy the text between the <script> tags
+1. Go to https://console.firebase.google.com/
+1. Click "VENote"
+1. Click "Add Firebase to your web app"
+1. Copy the text between the <script> tags
 ```javascript
 // Initialize Firebase
 var config = {
