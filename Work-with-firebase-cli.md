@@ -15,8 +15,16 @@ $ firebase list
 ┌──────────────────────┬───────────────────────┬─────────────┐
 │ Name                 │ Project ID / Instance │ Permissions │
 ├──────────────────────┼───────────────────────┼─────────────┤
-│ *VENote*               │ <project id>          │ Owner       │
+│ VENote               │ <project id>          │ Owner       │ <- check for this
 ├──────────────────────┼───────────────────────┼─────────────┤
 │ test-project         │ test-project          │ Owner       │
 └──────────────────────┴───────────────────────┴─────────────┘
+```
+
+Add VENote as the default project
+```bash
+$ firebase use --add
+? Which project do you want to add? (Use arrow keys)
+❯ <project id>
+  test-project
 ```
