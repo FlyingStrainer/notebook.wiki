@@ -43,7 +43,7 @@ $ firebase use --add
 1. Click "VENote"
 1. Click "Add Firebase to your web app"
 1. Copy the text between the <script> tags
-```javascript
+  ```javascript
 // Initialize Firebase
 var config = {
 ...
@@ -51,7 +51,7 @@ var config = {
 firebase.initializeApp(config);
 ```
 1. Create file src/fire.js
-```javascript
+  ```javascript
 // Initialize Firebase
 import firebase from 'firebase'
 var config = { /* COPY THE ACTUAL CONFIG FROM FIREBASE CONSOLE */
