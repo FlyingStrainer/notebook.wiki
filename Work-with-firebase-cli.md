@@ -10,7 +10,7 @@ $ npm install -g firebase-tools
 ```
 
 Check for VENote
-```bash
+```
 $ firebase list
 ┌──────────────────────┬───────────────────────┬─────────────┐
 │ Name                 │ Project ID / Instance │ Permissions │
@@ -22,7 +22,7 @@ $ firebase list
 ```
 
 Add VENote as the default project
-```bash
+```
 $ firebase use --add
 ? Which project do you want to add? (Use arrow keys)
 ❯ <project id>
