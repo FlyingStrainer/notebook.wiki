@@ -1,11 +1,11 @@
 Check for firebase-tools
-```bash
+```
 $ firebase --version
 3.12.0
 ```
 
 Install firebase-tools
-```bash
+```
 $ npm install -g firebase-tools
 ```
 
