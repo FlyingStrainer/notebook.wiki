@@ -49,7 +49,7 @@ var config = {
 ...
 };
 firebase.initializeApp(config);
-```
+  ```
 1. Create file src/fire.js
   ```javascript
   // Initialize Firebase
