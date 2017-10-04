@@ -6,7 +6,7 @@
 
 This is the shared location of repositories for both development of backend and frontend, and showcase of the production branch
 
-/srv contains the following files
+/srv contains the following files:
 
 
 /backend
