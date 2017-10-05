@@ -5,6 +5,9 @@
 clone https://github.com/FlyingStrainer/notebook.git
 cd notebook/app/
 npm install
+cd functions
+npm install
+cd ..
 ```
 
 ## Start work on a feature
