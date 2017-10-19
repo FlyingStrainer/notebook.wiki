@@ -2,8 +2,8 @@
 
 If you think a rule is stupid, message Jarett on Slack.
 
-Do not push if you have an lint error.
-Try to remove warnings before pushing.
+* Do not push if you have an lint error.
+* Try to remove warnings before pushing.
 
 ## How to lint
 
